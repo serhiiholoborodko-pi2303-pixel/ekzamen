@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Майстерня — Handcraft Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Jost:wght@300;400;500;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       HEADER
+  ═══════════════════════════════════════════ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">
+        <span class="header__logo-icon">⚒</span>
+        <span class="header__logo-text">Майстерня</span>
+      </a>
+      <nav class="header__nav">
+        <ul class="header__menu">
+          <li><a href="#about">Про нас</a></li>
+          <li><a href="#services">Послуги</a></li>
+          <li><a href="#works">Роботи</a></li>
+          <li><a href="#footer">Контакти</a></li>
+        </ul>
+      </nav>
+      <a href="#services" class="header__cta">Замовити</a>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════
+       TITLE (hero)
+  ═══════════════════════════════════════════ -->
+  <div class="hero">
+    <div class="hero__bg-wrap">
+      <img
+        src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=1600&q=85"
+        alt="Столярна майстерня — деревина та інструменти"
+        class="hero__bg"
+      />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__tag">Ручна робота · Якість · Душа</p>
+      <h1 class="hero__h1">Зроблено<br /><em>з любов'ю</em><br />до деталей</h1>
+      <p class="hero__lead">
+        Столярна майстерня, де кожен виріб — це історія майстра,
+        матеріалу і часу.
+      </p>
+      <div class="hero__btns">
+        <a href="#works" class="btn btn--light">Переглянути роботи</a>
+        <a href="#about" class="btn btn--ghost">Про майстерню</a>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">↓</div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION — ПРО НАС
+  ═══════════════════════════════════════════ -->
+  <section class="section about" id="about">
+    <div class="section__label">Хто ми</div>
+    <h2 class="section__title">Про майстерню</h2>
+
+    <!-- Два параграфи (Flexbox горизонтально) -->
+    <div class="about__cols">
+
+      <article class="about__col about__col--first">
+        <figure class="about__fig">
+          <img
+            src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80"
+            alt="Майстер за роботою"
+          />
+        </figure>
+        <div class="about__text">
+          <h3>Наша історія</h3>
+          <p>
+            Майстерня заснована у 2012 році. За 12 років ми виготовили понад
+            3 000 виробів — від маленьких різьблених рамок до масивних
+            обідніх столів із дуба та горіха.
+          </p>
+          <ul class="check-list">
+            <li>Понад 3 000 виготовлених виробів</li>
+            <li>Тільки натуральна деревина</li>
+            <li>Гарантія якості 5 років</li>
+            <li>Безкоштовна доставка по Україні</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="about__col">
+        <figure class="about__fig">
+          <img
+            src="assets/image/вироби.jpg"
+            alt="Готові вироби з дерева"
+          />
+        </figure>
+        <div class="about__text">
+          <h3>Наш підхід</h3>
+          <p>
+            Кожен замовлений виріб ми робимо індивідуально. Жодних
+            конвеєрів — тільки руки майстра, хороший інструмент
+            і перевірений матеріал.
+          </p>
+          <ol class="num-list">
+            <li>Обговорення ідеї та ескіз</li>
+            <li>Вибір матеріалу разом із клієнтом</li>
+            <li>Виготовлення та обробка</li>
+            <li>Доставка та встановлення</li>
+          </ol>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION — ПОСЛУГИ
+  ═══════════════════════════════════════════ -->
+  <section class="services" id="services">
+    <div class="services__inner">
+      <div class="services__header">
+        <div class="section__label section__label--light">Що ми робимо</div>
+        <h2 class="section__title section__title--light">Послуги</h2>
+      </div>
+      <div class="services__grid">
+
+        <div class="service-card">
+          <span class="service-card__icon">🪑</span>
+          <h3>Меблі на замовлення</h3>
+          <p>Столи, стільці, шафи, ліжка — будь-який виріб за вашим ескізом або нашим проєктом.</p>
+        </div>
+
+        <div class="service-card">
+          <span class="service-card__icon">🖼</span>
+          <h3>Декоративні панелі</h3>
+          <p>Різьблені та фрезеровані панелі для інтер'єру, фасадів і рекламних конструкцій.</p>
+        </div>
+
+        <div class="service-card">
+          <span class="service-card__icon">🎁</span>
+          <h3>Подарункові вироби</h3>
+          <p>Іменні дошки, підставки, кухонне приладдя та сувеніри з гравіюванням.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION — РОБОТИ (галерея)
+  ═══════════════════════════════════════════ -->
+  <section class="section works" id="works">
+    <div class="section__label">Портфоліо</div>
+    <h2 class="section__title">Наші роботи</h2>
+    <div class="gallery">
+      <div class="gallery__item gallery__item--big">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80" alt="Дубовий стіл" />
+        <div class="gallery__caption">Обідній стіл · Дуб</div>
+      </div>
+      <div class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=600&q=80" alt="Полиця з дерева" />
+        <div class="gallery__caption">Полиця · Сосна</div>
+      </div>
+      <div class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=600&q=80" alt="Крісло з дерева" />
+        <div class="gallery__caption">Крісло · Горіх</div>
+      </div>
+      <div class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=600&q=80" alt="Дерев'яна рамка" />
+        <div class="gallery__caption">Рамки · Дуб</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">⚒ Майстерня</p>
+        <p class="footer__tagline">Ручна робота з душею — з 2012 року</p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__title">Навігація</p>
+        <ul>
+          <li><a href="#about">Про нас</a></li>
+          <li><a href="#services">Послуги</a></li>
+          <li><a href="#works">Роботи</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <p class="footer__title">Контакти</p>
+        <p>📞 +38 (050) 000-00-00</p>
+        <p>📧 info@maisternia.ua</p>
+        <p>📍 Україна</p>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <p>© 2026 Майстерня. Усі права захищено.</p>
+      <p>Виконав: <strong>Голобородько С.В.</strong></p>
+    </div>
+  </footer>
+
+</body>
+</html>
+EOF
